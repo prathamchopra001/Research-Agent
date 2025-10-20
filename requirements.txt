@@ -1,0 +1,12 @@
+streamlit
+tqdm
+arxiv
+langchain
+langchain_community
+langchain_core
+transformers
+sentence_transformers
+huggingface_hub
+faiss-cpu
+pypdf
+ctransformers
